@@ -1,0 +1,15 @@
+package com.ecommerce.order_service.controller.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Positive;
+import lombok.Data;
+
+@Data
+public class CreateOrderRequestDto {
+    @NotBlank
+    public String productId;
+    @Positive
+    public int quantity;
+    @NotBlank
+    public String userId;
+}
